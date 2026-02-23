@@ -31,7 +31,7 @@ function ProductList({ onCartClick }) {
                 },
                 {
                     name: "Boston Fern",
-                    image: "https://cdn.pixabay.com/photo/2020/04/04/19/09/fern-5003507_1280.jpg",
+                    image: "https://images.unsplash.com/photo-1550989460-0adf9ea622e2?q=80&w=300&auto=format&fit=crop",
                     description: "Adds humidity to the room while purifying air.",
                     cost: "$14"
                 },
