@@ -21,7 +21,7 @@ function App() {
       {!showProducts ? (
         <div className="landing-page">
           <div className="landing-content">
-            <h1>Paradise Nursery</h1>
+            <h1>Welcome To Paradise Nursery</h1>
             <div className="divider"></div>
             <p>Where Green Meets Serenity</p>
             <button className="get-started-btn" onClick={handleGetStarted}>

@@ -13,15 +13,39 @@ function ProductList({ onCartClick }) {
             plants: [
                 {
                     name: "Snake Plant",
-                    image: "https://images.unsplash.com/photo-1628155930542-3c7a64e2c833?auto=format&fit=crop&w=300&q=80",
+                    image: "https://cdn.pixabay.com/photo/2021/01/22/06/04/snake-plant-5939187_1280.jpg",
                     description: "Produces oxygen at night, improving air quality.",
                     cost: "$15"
                 },
                 {
                     name: "Spider Plant",
-                    image: "https://images.unsplash.com/photo-1608161779298-f42256d2c58d?auto=format&fit=crop&w=300&q=80",
+                    image: "https://cdn.pixabay.com/photo/2018/07/11/06/47/chlorophytum-3530413_1280.jpg",
                     description: "Filters formaldehyde and xylene from the air.",
                     cost: "$12"
+                },
+                {
+                    name: "Peace Lily",
+                    image: "https://cdn.pixabay.com/photo/2019/06/12/14/14/peace-lilies-4269365_1280.jpg",
+                    description: "Removes mold spores and purifies the air.",
+                    cost: "$18"
+                },
+                {
+                    name: "Boston Fern",
+                    image: "https://cdn.pixabay.com/photo/2020/04/04/19/09/fern-5003507_1280.jpg",
+                    description: "Adds humidity to the room while purifying air.",
+                    cost: "$14"
+                },
+                {
+                    name: "Rubber Plant",
+                    image: "https://cdn.pixabay.com/photo/2020/02/15/11/49/flower-4850729_1280.jpg",
+                    description: "Great for removing indoor toxins.",
+                    cost: "$17"
+                },
+                {
+                    name: "Aloe Vera",
+                    image: "https://cdn.pixabay.com/photo/2018/04/02/07/42/leaf-3283175_1280.jpg",
+                    description: "Purifies the air and has healing properties for skin.",
+                    cost: "$14"
                 }
             ]
         },
@@ -30,15 +54,39 @@ function ProductList({ onCartClick }) {
             plants: [
                 {
                     name: "Lavender",
-                    image: "https://images.unsplash.com/photo-1528756514091-dee5ecaa3278?auto=format&fit=crop&w=300&q=80",
+                    image: "https://images.unsplash.com/photo-1611909023032-2d6b3134caea?q=80&w=300&auto=format&fit=crop",
                     description: "Soothing scent, reducing stress and anxiety.",
                     cost: "$20"
                 },
                 {
                     name: "Jasmine",
-                    image: "https://images.unsplash.com/photo-1592729645009-b96d1e63d14b?auto=format&fit=crop&w=300&q=80",
+                    image: "https://images.unsplash.com/photo-1592729645009-b96d1e63d14b?q=80&w=300&auto=format&fit=crop",
                     description: "Sweet fragrance, promotes better sleep.",
                     cost: "$18"
+                },
+                {
+                    name: "Rosemary",
+                    image: "https://cdn.pixabay.com/photo/2019/10/11/07/12/rosemary-4541241_1280.jpg",
+                    description: "Invigorating scent, often used in cooking.",
+                    cost: "$15"
+                },
+                {
+                    name: "Mint",
+                    image: "https://cdn.pixabay.com/photo/2016/01/07/18/16/mint-1126282_1280.jpg",
+                    description: "Refreshing aroma to energize your space.",
+                    cost: "$12"
+                },
+                {
+                    name: "Lemon Balm",
+                    image: "https://cdn.pixabay.com/photo/2019/08/22/23/07/lemon-balm-4424683_1280.jpg",
+                    description: "Citrus scent that uplifts the mood.",
+                    cost: "$14"
+                },
+                {
+                    name: "Hyacinth",
+                    image: "https://cdn.pixabay.com/photo/2019/04/07/20/20/hyacinth-4110726_1280.jpg",
+                    description: "Beautifully fragrant spring blooms.",
+                    cost: "$22"
                 }
             ]
         },
@@ -46,16 +94,40 @@ function ProductList({ onCartClick }) {
             category: "Low Maintenance",
             plants: [
                 {
-                    name: "Aloe Vera",
-                    image: "https://images.unsplash.com/photo-1596495578065-6e0763fa1178?auto=format&fit=crop&w=300&q=80",
-                    description: "Healing properties and requires very little water.",
-                    cost: "$14"
-                },
-                {
                     name: "ZZ Plant",
-                    image: "https://images.unsplash.com/photo-1632207691143-643e2a9a9361?auto=format&fit=crop&w=300&q=80",
+                    image: "https://images.unsplash.com/photo-1632207691143-643e2a9a9361?q=80&w=300&auto=format&fit=crop",
                     description: "Thrives in low light and needs infrequent watering.",
                     cost: "$16"
+                },
+                {
+                    name: "Cast Iron Plant",
+                    image: "https://cdn.pixabay.com/photo/2017/02/16/18/04/cast-iron-plant-2072008_1280.jpg",
+                    description: "Extremely hardy and handles neglect well.",
+                    cost: "$20"
+                },
+                {
+                    name: "Pothos",
+                    image: "https://cdn.pixabay.com/photo/2018/11/15/10/32/plants-3816945_1280.jpg",
+                    description: "Tolerates low light and dry soil.",
+                    cost: "$10"
+                },
+                {
+                    name: "Jade Plant",
+                    image: "https://cdn.pixabay.com/photo/2014/08/03/14/08/succulent-409151_1280.jpg",
+                    description: "Succulent that thrives with minimal care.",
+                    cost: "$15"
+                },
+                {
+                    name: "Chinese Evergreen",
+                    image: "https://cdn.pixabay.com/photo/2018/05/20/19/06/chinese-evergreen-3416410_1280.jpg",
+                    description: "Tolerates poor light, dry air, and drought.",
+                    cost: "$18"
+                },
+                {
+                    name: "Snake Plant (Laurentii)",
+                    image: "https://cdn.pixabay.com/photo/2021/01/22/06/04/snake-plant-5939187_1280.jpg",
+                    description: "An incredibly tough, drought-tolerant plant.",
+                    cost: "$15"
                 }
             ]
         }
