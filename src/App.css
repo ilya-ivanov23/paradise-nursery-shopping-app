@@ -84,3 +84,49 @@ html {
 .about-us p {
   line-height: 1.6;
 }
+
+/* Global Navbar Styles */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background-color: #2e7d32;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    z-index: 1000;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar h3 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.cart-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.cart-counter {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background-color: #ff3b3b;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 7px;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+/* Ensuring no content hides under fixed navbar */
+.product-list-container,
+.cart-container {
+    margin-top: 100px !important;
+}
