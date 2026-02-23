@@ -19,7 +19,7 @@ function ProductList({ onCartClick }) {
                 },
                 {
                     name: "Spider Plant",
-                    image: "https://images.unsplash.com/photo-1596547609652-9cb5d8d1f7c0?auto=format&fit=crop&w=300&q=80",
+                    image: "https://images.unsplash.com/photo-1608161779298-f42256d2c58d?auto=format&fit=crop&w=300&q=80",
                     description: "Filters formaldehyde and xylene from the air.",
                     cost: "$12"
                 }
@@ -30,13 +30,13 @@ function ProductList({ onCartClick }) {
             plants: [
                 {
                     name: "Lavender",
-                    image: "https://images.unsplash.com/photo-1496362534591-62d2949fb5e3?auto=format&fit=crop&w=300&q=80",
+                    image: "https://images.unsplash.com/photo-1528756514091-dee5ecaa3278?auto=format&fit=crop&w=300&q=80",
                     description: "Soothing scent, reducing stress and anxiety.",
                     cost: "$20"
                 },
                 {
                     name: "Jasmine",
-                    image: "https://images.unsplash.com/photo-1598282367500-2d886de1f90a?auto=format&fit=crop&w=300&q=80",
+                    image: "https://images.unsplash.com/photo-1592729645009-b96d1e63d14b?auto=format&fit=crop&w=300&q=80",
                     description: "Sweet fragrance, promotes better sleep.",
                     cost: "$18"
                 }
